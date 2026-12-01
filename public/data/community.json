@@ -1,0 +1,123 @@
+{
+    "title": "Community | Group C12",
+    "hero": {
+        "eyebrow": "Get involved",
+        "heading": "Community Solutions Hub",
+        "intro": "Practical ways that individuals, local groups and policy makers can protect our water, oceans and climate. Use the filter to focus on one of our three goals."
+    },
+    "filter": {
+        "label": "Show actions for:",
+        "allLabel": "All goals",
+        "goals": [
+            {
+                "id": "water",
+                "label": "Clean Water and Sanitation"
+            },
+            {
+                "id": "ocean",
+                "label": "Life Below Water"
+            },
+            {
+                "id": "climate",
+                "label": "Climate Action"
+            }
+        ],
+        "countTemplate": "Showing {n} of {total} actions",
+        "empty": "No actions match this filter."
+    },
+    "sections": [
+        {
+            "id": "individual",
+            "heading": "Individual Actions",
+            "intro": "Small, everyday choices add up when many people make them.",
+            "items": [
+                {
+                    "title": "Use water wisely",
+                    "text": "Fix leaks, take shorter showers and choose water-efficient appliances to reduce demand on local supplies.",
+                    "goals": [
+                        "water"
+                    ]
+                },
+                {
+                    "title": "Cut single-use plastic",
+                    "text": "Carry reusable bottles and bags, and avoid packaging that ends up in rivers and seas.",
+                    "goals": [
+                        "ocean",
+                        "water"
+                    ]
+                },
+                {
+                    "title": "Lower your carbon footprint",
+                    "text": "Walk, cycle or use public transport, and choose energy-efficient options at home.",
+                    "goals": [
+                        "climate"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "community",
+            "heading": "Community Projects",
+            "intro": "Local groups can achieve what individuals cannot do alone.",
+            "items": [
+                {
+                    "title": "Beach and river clean-ups",
+                    "text": "Volunteer days that remove litter before it reaches the sea and record what is found.",
+                    "goals": [
+                        "ocean",
+                        "water"
+                    ]
+                },
+                {
+                    "title": "Community water access",
+                    "text": "Shared projects that improve safe drinking water and sanitation for neighbourhoods in need.",
+                    "goals": [
+                        "water"
+                    ]
+                },
+                {
+                    "title": "Local renewable energy",
+                    "text": "Community-owned solar or wind schemes that cut emissions and keep the benefits local.",
+                    "goals": [
+                        "climate"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "policy",
+            "heading": "Policy and Innovation",
+            "intro": "Decisions made by local policy makers shape what is possible for everyone else.",
+            "items": [
+                {
+                    "title": "Invest in water treatment and recycling",
+                    "text": "Modern treatment and reuse systems reduce pollution and protect supply for the future.",
+                    "goals": [
+                        "water"
+                    ]
+                },
+                {
+                    "title": "Protect marine areas",
+                    "text": "Support marine protected areas and sustainable fishing rules that let fish stocks recover.",
+                    "goals": [
+                        "ocean"
+                    ]
+                },
+                {
+                    "title": "Set clear climate targets",
+                    "text": "Plan for lower emissions, energy efficiency and protecting natural carbon sinks, with progress reported publicly.",
+                    "goals": [
+                        "climate",
+                        "ocean"
+                    ]
+                }
+            ]
+        }
+    ],
+    "cta": {
+        "heading": "Want to stay involved?",
+        "text": "Join our newsletter for updates on projects and policy ideas.",
+        "buttonLabel": "Join the newsletter",
+        "href": "form.html"
+    }
+}
