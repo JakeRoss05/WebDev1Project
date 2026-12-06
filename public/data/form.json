@@ -1,0 +1,96 @@
+{
+    "title": "Newsletter Sign-up | Group C12",
+    "eyebrow": "Newsletter",
+    "heading": "Join our newsletter",
+    "intro": "Regular updates on clean water, ocean health and climate action for local policy makers.",
+    "formHeading": "Your details",
+    "requiredNote": "Fields marked with * are required.",
+    "endpoint": "/api/signup",
+    "submitLabel": "Subscribe",
+    "submittingLabel": "Sending…",
+    "fields": [
+        {
+            "name": "firstName",
+            "label": "First name",
+            "type": "text",
+            "required": true,
+            "minLength": 2,
+            "maxLength": 50,
+            "pattern": "^[A-Za-z' -]+$",
+            "messages": {
+                "required": "Enter your first name.",
+                "minLength": "First name must be at least 2 characters.",
+                "maxLength": "First name must be 50 characters or fewer.",
+                "pattern": "First name can only contain letters, spaces, hyphens and apostrophes."
+            }
+        },
+        {
+            "name": "lastName",
+            "label": "Last name",
+            "type": "text",
+            "required": true,
+            "minLength": 2,
+            "maxLength": 50,
+            "pattern": "^[A-Za-z' -]+$",
+            "messages": {
+                "required": "Enter your last name.",
+                "minLength": "Last name must be at least 2 characters.",
+                "maxLength": "Last name must be 50 characters or fewer.",
+                "pattern": "Last name can only contain letters, spaces, hyphens and apostrophes."
+            }
+        },
+        {
+            "name": "email",
+            "label": "Email address",
+            "type": "email",
+            "required": true,
+            "maxLength": 254,
+            "pattern": "^[^\\s@<>\"]+@[^\\s@<>\"]+\\.[^\\s@<>\"]{2,}$",
+            "hint": "We will send the newsletter to this address.",
+            "messages": {
+                "required": "Enter your email address.",
+                "maxLength": "Email address must be 254 characters or fewer.",
+                "pattern": "Enter a valid email address, for example name@example.com."
+            }
+        },
+        {
+            "name": "interests",
+            "label": "Topics you are interested in",
+            "type": "checkboxes",
+            "hint": "Optional. Choose any that apply.",
+            "options": [
+                {
+                    "value": "water",
+                    "label": "Clean Water and Sanitation"
+                },
+                {
+                    "value": "ocean",
+                    "label": "Life Below Water"
+                },
+                {
+                    "value": "climate",
+                    "label": "Climate Action"
+                }
+            ]
+        },
+        {
+            "name": "comments",
+            "label": "Comments",
+            "type": "textarea",
+            "required": true,
+            "minLength": 10,
+            "maxLength": 500,
+            "rows": 5,
+            "hint": "Tell us what you would like to see in the newsletter.",
+            "messages": {
+                "required": "Enter a comment.",
+                "minLength": "Comments must be at least 10 characters.",
+                "maxLength": "Comments must be 500 characters or fewer."
+            }
+        }
+    ],
+    "messages": {
+        "failure": "Your sign-up was not submitted. Please check the highlighted fields and try again.",
+        "network": "We could not reach the server. Check your connection and try again."
+    }
+}

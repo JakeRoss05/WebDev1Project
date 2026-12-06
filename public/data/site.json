@@ -1,0 +1,45 @@
+{
+    "brand": "C12",
+    "brandSub": "Group",
+    "nav": [
+        {
+            "label": "Our Goals",
+            "href": "index.html#goals"
+        },
+        {
+            "label": "Community",
+            "href": "community.html"
+        },
+        {
+            "label": "Resources",
+            "href": "index.html#resources"
+        },
+        {
+            "label": "About",
+            "href": "index.html#about"
+        },
+        {
+            "label": "Newsletter",
+            "href": "form.html",
+            "cta": true
+        }
+    ],
+    "footer": {
+        "tagline": "Group C12 · 2026",
+        "links": [
+            {
+                "label": "Our Goals",
+                "href": "index.html#goals"
+            },
+            {
+                "label": "Community",
+                "href": "community.html"
+            },
+            {
+                "label": "Newsletter",
+                "href": "form.html"
+            }
+        ],
+        "extra": "Environmental solutions for water, oceans, and climate."
+    }
+}
