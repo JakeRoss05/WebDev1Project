@@ -353,6 +353,112 @@ h1, h2, h3, .logo-text {
     text-align: center;
 }
 
+/* Presentation galleries */
+.gallery-body {
+    min-height: 100vh;
+    background: #f8fcfd;
+}
+
+.gallery-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.gallery-back {
+    color: var(--ocean-blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.gallery-back:hover {
+    text-decoration: underline;
+}
+
+.gallery-logo {
+    color: var(--ocean-blue);
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.gallery-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 5rem;
+}
+
+.gallery-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.gallery-eyebrow {
+    margin-bottom: 0.5rem;
+    color: var(--teal);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.gallery-heading h1 {
+    margin-bottom: 0.75rem;
+    color: var(--dark-navy);
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.gallery-heading > p:last-child {
+    color: var(--text-light);
+}
+
+.gallery-status {
+    margin-bottom: 1rem;
+    color: var(--text-light);
+    text-align: center;
+}
+
+.presentation-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+    gap: 1.5rem;
+}
+
+.presentation-slide {
+    overflow: hidden;
+    border: 1px solid #e2eef2;
+    border-radius: 12px;
+    background: white;
+    color: var(--dark-navy);
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(31, 59, 77, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.presentation-slide:hover,
+.presentation-slide:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(31, 59, 77, 0.12);
+}
+
+.presentation-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: var(--light-grey);
+}
+
+.presentation-slide-caption {
+    display: block;
+    padding: 1rem 1.2rem;
+    font-weight: 600;
+}
+
 /* Placeholders */
 .placeholder-section {
     padding: 5rem 0;
