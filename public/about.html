@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Group C12</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+    <nav class="navbar">
+        
+            <a class="logo" href="index.html" aria-label="Group C12 home">
+            <span class="logo-text">C12</span>
+            <span class="logo-sub">Group</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="community.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+    <main class="container about-page">
+        <div class="about-intro-grid">
+    <div class="goal-card">
+        <h1 id="about-heading"></h1>
+        <p id="about-intro"></p>
+    </div>
+
+    <div class="goal-card">
+        <h2 id="purpose-heading"></h2>
+        <p id="about-purpose"></p>
+    </div>
+</div>
+    <h2 class="section-title" id="team-heading"></h2>
+    <div class="goals-grid" id="team-grid"></div>
+    <template id="team-card-template">
+    <article class="goal-card">
+        <h3></h3>
+        <p></p>
+        <p><strong>Responsibilities:</strong> <span></span></p>
+        <p><strong>Contributions:</strong> <span></span></p>
+    </article>
+</template>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-text">C12</span>
+                <p>Group C12 · 2026</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#goals">Our Goals</a>
+                <a href="index.html#designs">Designs</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="footer-extra">
+                <p>Bibliography & further resources available on request.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="js/about.js"></script>
+</body>
+</html>
