@@ -1,0 +1,29 @@
+{
+    
+    "heading": "About Group C12",
+    "intro": "We're Group C12, a team of Computer Science students at the University of East Anglia. We built this website for our Web-Based Programming module to explore three Sustainable Development Goals: Clean Water and Sanitation, Life Below Water, and Climate Action.",
+    "purpose": "Clean water, healthy oceans, and a stable climate affect people and wildlife. We wanted to bring these topics together in one place so visitors can learn about the challenges, see what’s being done, and find ways to get involved.",
+    "purposeHeading": "Why we built this site",
+    "teamHeading": "Meet the team",
+    "team": [
+    {
+        "name": "Jake Ross",
+        "bio": "I’m a 20 year old Computer Science student with a strong interest in technology, hardware, and machine learning. Outside of my studies I enjoy staying active through the gym, running, and hiking, and I also like playing chess and video games in my free time",
+        "responsibilities": "Homepage, shared navigation and footer, and site styling.",
+        "contributions": "Created wireframes and site maps, worked on the homepage and shared navigation and footer, and styled the site with CSS."
+    },
+    {
+        "name": "Luke Gage",
+        "bio": "Im a computer scientist who loves the outdoors. im the kit secretary for UEA's Mountaineering club and I spend most my weekends in the mountains and firmly believe the world as a whole needs to be doing much more for this planet and nature",
+        "responsibilities": "Team coordination, the Community page, and the newsletter sign-up form.",
+        "contributions": "Set up and managed the Trello board, allocated tasks, built the Community page and newsletter sign-up form, and added form validation."
+    },
+    {
+        "name": "Afsar Ali",
+        "bio": "I’m a first-year Computer Science student at the University of East Anglia, an entrepreneur, and a restaurant owner. I enjoy the hands-on side of running a business, especially solving everyday problems and finding ways to improve how things work. I’m also interested in how I can put what I learn in Computer Science to use in my business.",
+        "responsibilities": "About, Contact, and Resources pages, plus keeping the site’s design consistent.",
+        "contributions": "Created the site mood board and initial designs, and built the About page’s introduction and team card layout."
+    }
+]
+
+}

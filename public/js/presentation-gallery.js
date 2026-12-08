@@ -59,13 +59,13 @@ if (!gallery) {
     gallery.slides.forEach(slide => {
         const card = document.createElement('a');
         card.className = 'presentation-slide';
-        card.href = `PresentationSlides/Slide${slide.number}.jpg`;
+        card.href = `assets/PresentationSlides/Slide${slide.number}.jpg`;
         card.target = '_blank';
         card.rel = 'noopener';
         card.setAttribute('aria-label', `Open slide ${slide.number}: ${slide.title} in a new tab`);
 
         const image = document.createElement('img');
-        image.src = `PresentationSlides/Slide${slide.number}.jpg`;
+        image.src = `assets/PresentationSlides/Slide${slide.number}.jpg`;
         image.alt = slide.title;
         image.loading = 'lazy';
 

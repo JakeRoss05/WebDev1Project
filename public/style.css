@@ -39,6 +39,25 @@ h1, h2, h3, .logo-text {
     padding: 0 1.5rem;
 }
 
+.about-page {
+    padding-top: 96px;
+}
+
+.about-intro-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 352px), 1fr));
+    gap: 32px;
+    
+}
+
+#team-heading {
+    margin-top: 32px;
+}
+.about-page .goal-card {
+    background-color: white;
+    border: 1px solid #d4e5ea;
+}
+
 /* Header & Nav */
 .header {
     position: fixed;
