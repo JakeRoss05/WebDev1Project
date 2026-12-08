@@ -11,6 +11,10 @@
             "href": "community.html"
         },
         {
+            "label": "Contact",
+            "href": "contact.html"
+        },
+        {
             "label": "Resources",
             "href": "index.html#resources"
         },
@@ -34,6 +38,10 @@
             {
                 "label": "Community",
                 "href": "community.html"
+            },
+            {
+                "label": "Contact",
+                "href": "contact.html"
             },
             {
                 "label": "Newsletter",
